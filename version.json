@@ -1,7 +1,7 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "url": "https://github.com/caine777-data/fca-extract-releases/releases/latest",
-  "notes": "Mes extractions : enregistrez vos filtres sous un nom.",
+  "notes": "Nouvelle extraction « Contrats en alternance » avec feuille « À régulariser ».",
   "version_minimale": "0.6.0",
   "obligatoire": false
 }
