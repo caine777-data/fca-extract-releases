@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "url": "https://github.com/caine777-data/fca-extract-releases/releases/latest",
-  "notes": "Nouvelle extraction « Contrats en alternance » avec feuille « À régulariser ».",
+  "notes": "Nouvelle rubrique « Contrôles » : contrôle des saisies (échéances, factures, alternance).",
   "version_minimale": "0.6.0",
   "obligatoire": false
 }
