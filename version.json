@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "url": "https://github.com/caine777-data/fca-extract-releases/releases/latest",
-  "notes": "Nouvelle rubrique « Contrôles » : contrôle des saisies (échéances, factures, alternance).",
+  "notes": "Contrôle des saisies : nouvelles feuilles « Dates et états » et « Doublons ».",
   "version_minimale": "0.6.0",
   "obligatoire": false
 }
