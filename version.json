@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "url": "https://github.com/caine777-data/fca-extract-releases/releases/latest",
-  "notes": "Mise à jour automatique ; feuille Totaux dans « Séances par action ».",
+  "notes": "Mes extractions : enregistrez vos filtres sous un nom.",
   "version_minimale": "0.6.0",
   "obligatoire": false
 }
