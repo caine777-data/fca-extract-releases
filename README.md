@@ -1,9 +1,22 @@
-# FCA Extract : versions publiées
+# FCA Extract
 
-Ce dépôt ne contient que les fichiers de diffusion de FCA Extract (extractions Excel
-de FCA Manager, outil interne MFCA). Le code source n'est pas ici.
+Application Windows qui produit des extractions Excel à partir de FCA Manager, et contrôle les saisies (dates, états, doublons).
 
-- `version.json` : dernière version publiée, lue par l'application au démarrage
-  pour proposer la mise à jour.
-- `etat.json` : `{"bloque": false}` ; `true` suspend l'usage de l'application.
-- Releases : installeurs Windows `FCAExtract-Setup-<version>.exe`.
+Ce dépôt sert uniquement à diffuser l'application. Le code source n'y est pas.
+
+## Télécharger
+
+La dernière version est sur la page [Releases](https://github.com/caine777-data/fca-extract-releases/releases/latest) : prenez le fichier `FCAExtract-Setup-<version>.exe`.
+
+## Installer
+
+Double-cliquez sur le fichier téléchargé. L'application n'est pas signée par un certificat payant : si Windows affiche « Windows a protégé votre ordinateur », cliquez sur *Informations complémentaires*, puis sur *Exécuter quand même*.
+
+## Mises à jour
+
+Au démarrage, FCA Extract vérifie si une nouvelle version existe et vous propose de l'installer.
+
+## Contenu du dépôt
+
+- `version.json` : numéro de la dernière version, lu par l'application au démarrage.
+- `etat.json` : état du service, lu par l'application au démarrage.
